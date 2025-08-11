@@ -1,0 +1,22 @@
+Error creating company: Message: 
+Stacktrace:
+#0 0x5616baa9405a <unknown>
+#1 0x5616ba533a70 <unknown>
+#2 0x5616ba585907 <unknown>
+#3 0x5616ba585b01 <unknown>
+#4 0x5616ba5d3d54 <unknown>
+#5 0x5616ba5ab40d <unknown>
+#6 0x5616ba5d114f <unknown>
+#7 0x5616ba5ab1b3 <unknown>
+#8 0x5616ba57759b <unknown>
+#9 0x5616ba578971 <unknown>
+#10 0x5616baa5922b <unknown>
+#11 0x5616baa5cf79 <unknown>
+#12 0x5616baa40309 <unknown>
+#13 0x5616baa5db28 <unknown>
+#14 0x5616baa24bef <unknown>
+#15 0x5616baa810e8 <unknown>
+#16 0x5616baa812c6 <unknown>
+#17 0x5616baa93036 <unknown>
+#18 0x7f30f2494ac3 <unknown>
+

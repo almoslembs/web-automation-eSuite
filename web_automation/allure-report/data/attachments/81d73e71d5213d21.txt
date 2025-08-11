@@ -1,0 +1,26 @@
+Error creating company: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x55ba83+63395]
+	GetHandleVerifier [0x0x55bac4+63460]
+	(No symbol) [0x0x3a2113]
+	(No symbol) [0x0x391b20]
+	(No symbol) [0x0x3af922]
+	(No symbol) [0x0x415c9c]
+	(No symbol) [0x0x430099]
+	(No symbol) [0x0x40f1a6]
+	(No symbol) [0x0x3de7b2]
+	(No symbol) [0x0x3df654]
+	GetHandleVerifier [0x0x7d8883+2672035]
+	GetHandleVerifier [0x0x7d3cba+2652634]
+	GetHandleVerifier [0x0x582bca+223466]
+	GetHandleVerifier [0x0x572cb8+158168]
+	GetHandleVerifier [0x0x57978d+185517]
+	GetHandleVerifier [0x0x563b78+96408]
+	GetHandleVerifier [0x0x563d02+96802]
+	GetHandleVerifier [0x0x54e90a+9770]
+	BaseThreadInitThunk [0x0x778e5d49+25]
+	RtlInitializeExceptionChain [0x0x77dbd1ab+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77dbd131+561]
+

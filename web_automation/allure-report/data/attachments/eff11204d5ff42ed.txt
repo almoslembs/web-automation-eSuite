@@ -1,0 +1,1 @@
+Error creating company: 'CompanyPage' object has no attribute 'fill_location_details'

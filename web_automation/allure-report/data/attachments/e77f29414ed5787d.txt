@@ -1,0 +1,14 @@
+company_name: almos
+email: almos@gmail.com
+phone: +62865715327
+industry_type: Retail
+company_type: Importer/Exporter
+language: English
+street_address: Jln ada
+country: Indonesia
+province: PAPUA BARAT
+city: KOTA SORONG
+district: KLAURUNG
+sub_district: GIWU
+postal_code: 98417
+branch_name: HQ

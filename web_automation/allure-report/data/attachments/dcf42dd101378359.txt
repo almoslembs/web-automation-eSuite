@@ -1,0 +1,1 @@
+[is_login_successful] Exception: BasePage.wait_for_element_visible() got an unexpected keyword argument 'timeout'

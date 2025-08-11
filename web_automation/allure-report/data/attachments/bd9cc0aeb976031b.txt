@@ -1,0 +1,1 @@
+Error creating company: 'CompanyPage' object has no attribute 'LANGUAGE_ENGLISH'

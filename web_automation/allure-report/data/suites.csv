@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that user can successfully login to eSuite with valid credentials","4648","TC-WEB-001: Successful Login to eSuite","tests","Sun Aug 10 07:32:41 WIB 2025","passed","Sun Aug 10 07:32:45 WIB 2025","TestLogin","test_TC1login","",""
+"Verify that user can create a new company with valid data","44504","TC-WEB-002: Create New Company","tests","Sun Aug 10 07:32:50 WIB 2025","passed","Sun Aug 10 07:33:35 WIB 2025","TestCompany","test_TC2TC3company","",""
+"Verify that user can successfully login to eSuite with valid credentials","4302","TC-WEB-001: Successful Login to eSuite","tests","Sun Aug 10 03:04:42 WIB 2025","passed","Sun Aug 10 03:04:46 WIB 2025","TestLogin","test_login","",""
+"Verify that user can create a new company with valid data","8563","TC-WEB-002: Create New Company","","Sun Aug 10 05:50:26 WIB 2025","passed","Sun Aug 10 05:50:35 WIB 2025","","","",""
+"Verify that created company data matches input in detail view","10941","TC-WEB-003: Verify Company Data in Detail View","tests","Sun Aug 10 03:04:26 WIB 2025","failed","Sun Aug 10 03:04:37 WIB 2025","TestCompany","test_company","",""
+"Verify that created company data matches input in detail view","10021","TC-WEB-003: Verify Company Data in Detail View","tests","Sun Aug 10 07:33:40 WIB 2025","passed","Sun Aug 10 07:33:50 WIB 2025","TestCompany","test_TC2TC3company","",""
+"Verify that user can create a new company with valid data","35458","TC-WEB-002: Create New Company","tests","Sun Aug 10 03:03:46 WIB 2025","passed","Sun Aug 10 03:04:22 WIB 2025","TestCompany","test_company","",""

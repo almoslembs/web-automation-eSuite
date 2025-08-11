@@ -1,0 +1,1 @@
+Error creating company: 'CompanyPage' object has no attribute 'click_next_button'
